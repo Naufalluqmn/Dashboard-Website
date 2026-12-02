@@ -184,7 +184,7 @@ footer { background: var(--accent) url("gambar/bg-dark.svg") center / 400px repe
 .card, .tl-item, .stat, .about-info li { box-shadow: 0 2px 10px rgba(0,0,0,.04); }
 .stat { background: rgba(245,245,245,.92); }
 
-/* ---------- KARTU PROJECT & SERTIFIKAT (gaya naufalluqman.my.id) ---------- */
+/* ---------- KARTU PROJECT & SERTIFIKAT  ---------- */
 .card { border-radius: 14px; border: 0; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
 .card .thumb { height: 210px; margin: 14px 14px 0; border-radius: 10px; overflow: hidden; }
 .card .thumb.cert { background: var(--white); border: 1px solid #ececec; }

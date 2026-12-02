@@ -27,9 +27,9 @@
           <div>
             <h4>Web</h4>
             <ul>
-              <li><a href="#project">Portfolio Website</a></li>
-              <li><a href="#project">E-Commerce</a></li>
-              <li><a href="#project">Landing Page</a></li>
+              <li><a href="https://github.com/naufalluqmn/portofolio">Portfolio Website</a></li>
+              <li><a href="https://naufalluqmn.github.io/Calculator-IP-Update/">IP Cumulative Calculator</a></li>
+              <li><a href="#project">Edutech: Pembelajaran Frontend Developer</a></li>
             </ul>
           </div>
           <div>
@@ -43,8 +43,7 @@
           <div>
             <h4>Kampus</h4>
             <ul>
-              <li><a href="#project">Struktur Data</a></li>
-              <li><a href="#project">Matriks &amp; Vektor</a></li>
+              <li><a href="#project">Tugas Pribadi</a></li>
               <li><a href="#project">Tugas Kelompok</a></li>
             </ul>
           </div>
@@ -79,10 +78,11 @@
       <a href="#sertifikat" class="btn outline">Lihat Sertifikat</a>
     </div>
     <div class="stats">
-      <div class="stat"><b data-count="4">0</b><span>Project</span></div>
-      <div class="stat"><b data-count="auto" data-count-selector="#sertifikat .card">2</b><span>Sertifikat</span></div>
-      <div class="stat"><b data-count="2">0</b><span>Project berjalan</span></div>
-      <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Semangat belajar</span></div>
+      <div class="stat"><b data-count="auto" data-count-selector="#project .card"></b><span>Project</span></div>
+      <div class="stat"><b data-count="auto" data-count-selector="#project .card[data-cat~='Berjalan']"></b><span>Project berjalan</span></div>
+      <div class="stat"><b data-count="auto" data-count-selector="#project .card[data-cat~='Selesai']"></b><span>Project Selesai</span></div>
+      <div class="stat"><b data-count="auto" data-count-selector="#sertifikat .card"></b><span>Sertifikat</span></div>
+      <!-- <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Semangat belajar</span></div> -->
     </div>
   </div>
 </section>
@@ -96,7 +96,7 @@
       <div class="about-photo">N</div>
       <div>
         <h3>Naufal Luqman Aliif</h3>
-        <p>Mahasiswa yang antusias di dunia teknologi. Saya suka membangun website, bereksperimen dengan IoT dan sistem embedded, serta terus belajar struktur data dan logika pemrograman.</p>
+        <p>Mahasiswa yang antusias di dunia teknologi. Saya suka membangun website, terutama di bidang Frontend Developer, serta sedang belajar di bidang Backend Developer.</p>
         <p>Website ini adalah tempat saya mengumpulkan project, sertifikat, dan perjalanan belajar saya.</p>
         <ul class="about-info">
           <li><span>📍 Lokasi</span> Indonesia</li>
@@ -118,46 +118,28 @@
       <div class="skill">
         <div class="skill-top">
           <span>HTML &amp; CSS</span>
-          <span>85%</span>
+          <span>80%</span> <!-- 80% -->
         </div>
         <div class="bar">
-          <span data-level="85"></span>
+          <span data-level="80"></span> <!-- 80% -->
         </div>
       </div>
       <div class="skill">
         <div class="skill-top">
           <span>JavaScript</span>
-          <span>70%</span>
+          <span>35%</span>
         </div>
         <div class="bar">
-          <span data-level="70"></span>
+          <span data-level="35"></span>
         </div>
       </div>
       <div class="skill">
         <div class="skill-top">
-          <span>Struktur Data</span>
-          <span>65%</span>
+          <span>MySQL</span>
+          <span>40%</span>
         </div>
         <div class="bar">
-          <span data-level="65"></span>
-        </div>
-      </div>
-      <div class="skill">
-        <div class="skill-top">
-          <span>IoT &amp; Embedded</span>
-          <span>60%</span>
-        </div>
-        <div class="bar">
-          <span data-level="60"></span>
-        </div>
-      </div>
-      <div class="skill">
-        <div class="skill-top">
-          <span>Matriks &amp; Vektor</span>
-          <span>60%</span>
-        </div>
-        <div class="bar">
-          <span data-level="60"></span>
+          <span data-level="40"></span>
         </div>
       </div>
     </div>
@@ -210,13 +192,13 @@
         </div>
       </article>
       <!--Project 3-->
-      <article class="card" data-cat="iot Berjalan">
+      <article class="card" data-cat="web Berjalan">
         <div class="thumb">
           <img src="https://picsum.photos/seed/project4/600/400.jpg" alt="IoT Monitoring" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="body">
-          <h3>IoT Monitoring</h3>
-          <p>Pemantauan sensor secara real-time menggunakan mikrokontroler.</p>
+          <h3>Edutech: Pembelajaran Frontend Developer</h3>
+          <p>Website pembelajaran Frontend menggunakan HTML, CSS, dan JavaScript untuk pemula .</p>
           <span class="tag">Berjalan</span>
           <div class="project-links">
             <a class="github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="Buka GitHub IoT Monitoring">
