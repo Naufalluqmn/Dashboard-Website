@@ -13,19 +13,32 @@ ul { list-style: none; }
 
 /* ---------- NAVBAR (fixed / tidak hilang saat scroll) ---------- */
 .navbar {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  position: fixed;
+  z-index: 1000;
+  top: 16px;
+  left: 50%;
+  right: auto;
+  width: min(calc(100% - 32px), 1120px);
   height: var(--nav-h);
+  transform: translateX(-50%);
+  border: 2px solid var(--light);
+  border-radius: 999px;
   background: rgba(255,255,255,.92);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid transparent;
-  transition: box-shadow .3s, border-color .3s, height .3s;
+  transition: box-shadow .3s, height .3s, transform .3s, opacity .3s;
 }
+
+/* .navbar.nav-hidden {
+  transform: translate(-50%, calc(-100% - 24px));
+  opacity: 0;
+  pointer-events: none;
+} */
 .navbar.scrolled { box-shadow: 0 6px 24px rgba(0,0,0,.08); border-color: var(--light); height: 64px; }
 .nav-inner { max-width: 1200px; height: 100%; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.25rem; color: var(--accent); }
 .logo-mark { width: 34px; height: 34px; border-radius: 10px; background: var(--accent); color: var(--white); display: grid; place-items: center; font-size: .95rem; }
 
-.nav-links { display: flex; align-items: center; gap: 6px; }
+.nav-links { display: flex; align-items: center; gap: 6px; border-radius: 2px; }
 .nav-links > li { position: relative; }
 .nav-link { display: flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px; font-weight: 500; font-size: .95rem; background: none; border: 0; cursor: pointer; font-family: inherit; color: var(--text); transition: background .2s, color .2s; }
 .nav-link:hover, .nav-link.active, .has-dropdown.open > .nav-link { background: var(--light); color: var(--accent); }
@@ -153,32 +166,32 @@ section { background: var(--white) url("gambar/bg-grid.svg") repeat; }
 .hero {
   background:
     linear-gradient(180deg, rgba(255,255,255,.35) 0%, rgba(255,255,255,.9) 100%),
-    url("gambar/bg-circuit.svg") center / 400px repeat;
+    url("picture-background/bg-circuit.svg") center / 400px repeat;
 }
 
 /* Section abu-abu muda: jaringan node */
 .alt {
   background:
     linear-gradient(rgba(245,245,245,.82), rgba(245,245,245,.82)),
-    url("gambar/bg-network.svg") center / 360px repeat;
+    url("picture-background/bg-network.svg") center / 360px repeat;
 }
 
 /* Header halaman Portfolio: baris kode */
 .page-head {
   background:
     linear-gradient(180deg, rgba(255,255,255,.4), rgba(255,255,255,.95)),
-    url("gambar/bg-code.svg") left top / 640px repeat;
+    url("picture-background/bg-code.svg") left top / 640px repeat;
 }
 
 /* Contact: sirkuit */
 #contact {
   background:
     linear-gradient(rgba(255,255,255,.8), rgba(255,255,255,.8)),
-    url("gambar/bg-circuit.svg") center / 400px repeat;
+    url("picture-background/bg-circuit.svg") center / 400px repeat;
 }
 
 /* Footer: sirkuit putih di atas hitam */
-footer { background: var(--accent) url("gambar/bg-dark.svg") center / 400px repeat; }
+footer { background: var(--accent) url("picture-background/bg-dark.svg") center / 400px repeat; }
 
 /* Kartu tetap putih agar teks mudah dibaca di atas gambar */
 .card, .tl-item, .stat, .about-info li { box-shadow: 0 2px 10px rgba(0,0,0,.04); }
@@ -201,6 +214,20 @@ footer { background: var(--accent) url("gambar/bg-dark.svg") center / 400px repe
 .github-link:hover { color: var(--white); background: var(--accent); transform: translateY(-2px); }
 .github-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 #sertifikat .grid { grid-template-columns: repeat(auto-fit, minmax(280px, 360px)); justify-content: center; }
+
+/* ---------- SIZE PiCT OF PROJECT ---------- */
+#project .card .thumb {
+  height: auto;
+}
+
+#project .card .thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ------------------------------------------- */
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 900px) {
