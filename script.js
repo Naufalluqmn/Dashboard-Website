@@ -3,6 +3,9 @@ const burger = document.getElementById('burger');
 const links = document.getElementById('navLinks');
 const dropdown = document.querySelector('.has-dropdown');
 const dropBtn = dropdown.querySelector('.nav-link');
+const projectGrid = document.querySelector('#project .grid');
+
+
 
 // Bayangan navbar saat di-scroll (navbar tetap menempel via position: fixed)
 const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 10);
@@ -98,8 +101,15 @@ const chips = document.querySelectorAll('.chip');
 chips.forEach(chip => chip.addEventListener('click', () => {
   chips.forEach(c => c.classList.remove('active'));
   chip.classList.add('active');
+
   const f = chip.dataset.filter;
   document.querySelectorAll('#project .card').forEach(card => {
-    card.classList.toggle('hide', f !== 'all' && !card.dataset.cat.split(' ').includes(f));
+    card.classList.toggle(
+      'hide',
+      f !== 'all' && !card.dataset.cat.split(' ').includes(f)
+    );
   });
+
+  projectGrid?.scrollTo({ left: 0, behavior: 'smooth' });
 }));
+
